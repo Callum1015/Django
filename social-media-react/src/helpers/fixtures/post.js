@@ -11,6 +11,8 @@ function postFixtures(isLiked = true, isEdited = false, user = undefined) {
     liked: isLiked,
     likes_count: Math.floor(Math.random() * 10),
     comments_count: Math.floor(Math.random() * 10),
+    created: faker.date.recent(),
+    updated: faker.date.recent(),
   };
 }
 
